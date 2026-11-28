@@ -11,6 +11,6 @@
 4. ...
 
 The whole code, visualizations, information and statistics are in this file: **"AmazonAnalysis.VC26.ipynb"**
-LINK --> **""**
+LINK --> **"https://github.com/Yehor4536/Amazon.in-analysis/blob/main/AmazonAnalysis.VC26.ipynb"**
 (All information, conclusions, and the most important data are in the very bottom of the code)...
 ______________________________________________________________________________________________________________________________________________________________________
